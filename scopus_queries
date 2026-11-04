@@ -1,4 +1,6 @@
-Query scopus paper: (1) ISSNs of relevant design journals and conference proceedings AND (2) AI-related keywords AND (3) domain-specific keywords associated with the research area
+Query scopus paper: 
+(1) ISSNs of relevant design journals and conference proceedings AND (2) AI-related keywords AND (3) domain-specific keywords associated with the research area
+
 
 Query part(1):
 ( ISSN ( 0890-0604 OR 1571-0882 OR 2053-4701 OR 1748-3050 OR 0954-4828 OR 1050-0472 OR 0934-9839 OR 2201-1323 ) OR SRCTITLE ( "Proceedings of the International Conference on Engineering Design" OR "Proceedings of International Design Conference" ) ) 
