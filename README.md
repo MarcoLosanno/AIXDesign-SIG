@@ -2,17 +2,17 @@
 
 This repository contains the search queries and selected scientific papers used in the study of implicit assumptions underlying Artificial Intelligence (AI) research in Engineering Design (ED).
 
-The study adopts a collaborative, expert-driven approach developed within the Artificial Intelligence X Design (AIXDesign) Special Interest Group (SIG) to identify and critically examine the assumptions that shape how AI is conceptualised and investigated within the ED research community.
+The study adopts a collaborative, expert-driven approach developed within the **Artificial Intelligence X Design (AIXDesign) Special Interest Group (SIG)** to identify and critically examine the assumptions that shape how AI is conceptualised and investigated within the ED research community.
 
 ## Research Areas
 
 The literature search covers five research areas, defined by AIXDesign SIG members during a dedicated workshop:
 
-- Human–AI Collaboration in Design
-- AI and Design Theory
-- AI and Early Stages of Design
-- AI and Detailed Design
-- AI Education in Design
+- **Human–AI Collaboration in Design**
+- **AI and Design Theory**
+- **AI and Early Stages of Design**
+- **AI and Detailed Design**
+- **AI Education in Design**
 
 ## Repository Contents
 
